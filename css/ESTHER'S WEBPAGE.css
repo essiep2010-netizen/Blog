@@ -1,0 +1,67 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.animal1 {
+    height: 100px;
+    width: 400px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: grey;
+    color: pink;
+    text-align: center;
+    border-style: solid;
+    border-color: lightblue;
+    border-radius: 10px ;
+    border-width: 5px;
+    margin: auto;
+}
+
+.parrot {
+    height: 150px;
+}
+
+.tiger {
+    height: 160px;
+}
+
+.dog {
+    width: 150px;
+}
+
+.cat {
+    width: 155px;
+}
+
+.giraffe {
+    width: 155px;
+}
+
+.lion {
+    width: 155px;
+}
+
+.snake {
+    width: 190px;
+}
+
+.turtle {
+    width: 190px;
+}
+
+.kangaroo {
+    width: 190px;
+}
+
+.deer {
+    height: 160px;
+}
+
+.blog {
+    color: palevioletred;
+}
+
+.body {
+background-color: aquamarine;
+}

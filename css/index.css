@@ -1,0 +1,23 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.boxs {
+    height: 40vh;
+    width: 50vh;
+    background-color: aquamarine;
+    margin: auto;
+}
+
+.innerbox {
+    background-color: aqua;
+    height: 20%;
+    width: 50%;
+}
+
+
+
+
+    
+ 
